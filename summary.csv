@@ -1,0 +1,5 @@
+﻿method,median_ms,p25_ms,p75_ms,speedup,saved_pct,stage_tasks,max_shuffle_rows,max_task_ms,operator,aqe_skew_split
+merge,40058.42,36919.22,40616.86,1.0,0.0,8.0,36524224.0,17156.0,SortMergeJoin,False
+broadcast,4982.28,4568.19,5122.44,8.04,87.56,8.0,60.0,47.0,BroadcastHashJoin,False
+salt,17852.55,16787.07,17966.41,2.24,55.43,8.0,9071929.0,7575.5,SortMergeJoin,False
+adaptive,40656.68,40399.55,40933.04,0.99,-1.49,8.0,36524224.0,17564.0,SortMergeJoin,False
